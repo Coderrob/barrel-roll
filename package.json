@@ -109,7 +109,7 @@
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "eslint-plugin-sonarjs": "^4.2.0",
     "eslint-plugin-unused-imports": "^4.2.0",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "jscpd": "^5.0.14",
     "madge": "^8.0.0",
     "make-coverage-badge": "^1.2.0",
